@@ -15,14 +15,31 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1723412322815159');
+fbq('set', 'autoConfig', false, '1512004167590676');
+fbq('init', '1512004167590676');
 fbq('track', 'PageView');
 </script>
 <noscript>
 <img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1723412322815159&ev=PageView&noscript=1"/>
+src="https://www.facebook.com/tr?id=1512004167590676&ev=PageView&noscript=1"/>
 </noscript>
 <!-- End Meta Pixel Code -->
+
+<script src="https://meta-track-production.up.railway.app/mt.js" data-channel="e9a8yefe" async></script>
+<script>
+// JOIN taps made before the tracker has loaded wait for it (max 3 s), so they also get a personal link.
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="t.me/"],a[href*="telegram.me/"],a[href^="tg:"],[data-mt-join]');
+  if (!a || window.MetaTrack || a.hasAttribute('data-mt-ignore') || /(t|telegram)\.me\/\w+bot([/?#]|$)/i.test(a.href || '')) return;
+  e.preventDefault(); e.stopImmediatePropagation();
+  var href = a.href, t = Date.now();
+  (function wait() {
+    if (window.MetaTrack) return window.MetaTrack.join(href);
+    if (Date.now() - t > 3000) { if (href) location.href = href; return; }
+    setTimeout(wait, 100);
+  })();
+}, true);
+</script>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -81,8 +98,8 @@ h1{font-size:29px;color:#f3c76b;margin-bottom:12px;letter-spacing:1px}
   </p>
   <div class="members">👥 104,600+ Subscribers</div>
   <a href="https://t.me/+twRHBwhi-CI4MzJl"
-     class="join-btn" target="_blank" rel="noopener">
-    ✈ JOIN TELEGRAM CHANNEL
+     class="join-btn" rel="noopener">
+    ✈ JOIN TELEGRAM
   </a>
   <p class="telegram-text">Connect with us on Telegram</p>
   <div class="disclaimer">
